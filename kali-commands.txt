@@ -1,0 +1,12 @@
+    1  hostname -I
+    2  sudo poweroff
+    3  ip a
+    4  ping -c 4 10.0.2.4 
+    5  ping -c 4 10.0.2.3
+    6  ssh tushar@10.0.2.4
+    7  for i in 1 2 3 4 5 6 7;\nz
+    8  for i in 1 2 3 4 5 6 7; do ssh tushar@10.0.2.4 -o PreferredAuthentications=password -o NumberOfPasswordprompts=1; done
+    9  for i in 1 2 3 4 5 6 7; do ssh tushar@10.0.2.4 -o PreferredAuthentications=password -o NumberOfPasswordprompts=1; done
+   10  ssh tushar@10.0.2.4
+   11  for i in 1 2 3 4 5 6 7; do ssh -o StrictHostkeyChecking=no tushar@10.0.2.4 -o  PreferredAuthentications=password -o NumberOfPasswordPrompts=1; done
+   12  mkdir -p ~/kali-export
